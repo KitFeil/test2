@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Веб-мессенджер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="messenger-container">
+        <div class="sidebar">
+            <div class="header">
+                <h2>Чаты</h2>
+                <button id="new-chat">+</button>
+            </div>
+            <div class="chat-list" id="chatList">
+                <!-- Список чатов будет здесь -->
+            </div>
+        </div>
+        
+        <div class="chat-area">
+            <div class="chat-header">
+                <h3 id="current-chat">Выберите чат</h3>
+            </div>
+            <div class="messages" id="messages">
+                <!-- Сообщения будут здесь -->
+            </div>
+            <div class="message-input">
+                <input type="text" id="messageInput" placeholder="Введите сообщение...">
+                <button id="sendButton">Отправить</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
